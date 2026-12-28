@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+/* レスポンシブ */
+@theme {
+    --breakpoint-mobile: 40rem;
+    --breakpoint-wide: 60rem;
+
+    --container-wide: 50em;
+}

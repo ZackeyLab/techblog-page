@@ -1,0 +1,10 @@
+services:
+  page:
+    build: .
+    ports:
+      - "${BIND_IP}:${APP_PORT}:3000"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    restart: ${RESTART_POLICY}
