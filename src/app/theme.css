@@ -12,11 +12,11 @@
 /* カラーパレット */
 @theme inline {
     --color-surface:      light-dark(var(--color-white), var(--color-stone-950));
-    --color-border:       light-dark(var(--color-stone-300), var(--color-stone-700));
+    --color-border:       light-dark(var(--color-slate-300), var(--color-stone-700));
 
-    --color-primary:      light-dark(var(--color-stone-600), var(--color-stone-300));
-    --color-primary-soft: light-dark(var(--color-stone-400), var(--color-stone-500));
-    --color-primary-bg:   light-dark(var(--color-stone-50), var(--color-stone-900));
+    --color-primary:      light-dark(var(--color-slate-600), var(--color-stone-300));
+    --color-primary-soft: light-dark(var(--color-slate-400), var(--color-stone-500));
+    --color-primary-bg:   light-dark(var(--color-slate-50), var(--color-stone-900));
 
     --color-safe:         light-dark(var(--color-green-600), var(--color-green-400));
     --color-safe-soft:    var(--color-green-400);
