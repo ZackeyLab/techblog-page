@@ -3,8 +3,13 @@ import Header from "@/components/layouts/Header";
 import Footer from "@/components/layouts/Footer";
 import "./globals.css";
 
+const appName = process.env.APP_NAME ?? "TechBlogPage";
+
 export const metadata: Metadata = {
-    title: "TemplatePage",
+    title: {
+        default: appName,
+        template: `%s | ${appName}`,
+    },
     description: "ZackeyLab",
 };
 

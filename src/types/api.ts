@@ -1,4 +1,8 @@
-export type Pagination<T> = {
+export type Resource<T> = {
+    data: T;
+};
+
+export type Paginated<T> = {
     data: T[];
 
     links: {
@@ -15,12 +19,5 @@ export type Pagination<T> = {
         total: number;
         from: number | null;
         to: number | null;
-        path: string;
-
-        links: {
-            url: string | null;
-            label: string;
-            active: boolean;
-        }[];
     };
 };

@@ -9,4 +9,6 @@ services:
       - .:/app
     env_file:
       - .env
-    restart: ${RESTART_POLICY}
+    environment:
+      TZ: Asia/Tokyo
+    restart: ${RESTART_POLICY:-no}

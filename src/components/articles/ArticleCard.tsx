@@ -17,7 +17,7 @@ export default function ArticleCard({ article }: Props) {
             <div className="relative aspect-video bg-primary-bg">
                 {article.thumbnail ? (
                     <Image
-                        src={article.thumbnail}
+                        src={`/api/articles/${article.id}/thumbnail`}
                         alt={article.title}
                         fill
                         unoptimized
@@ -59,12 +59,15 @@ export default function ArticleCard({ article }: Props) {
                 <div className="mt-auto flex justify-between items-center
                     text-xs text-primary-soft">
                     <span>{article.user.name}</span>
-                    <time dateTime={article.published_at}>
-                        {new Date(article.published_at).toLocaleDateString(
-                            "ja-JP",
-                            { timeZone: "Asia/Tokyo" }
-                        )}
-                    </time>
+
+                    {article.published_at && (
+                        <time dateTime={article.published_at}>
+                            {new Date(article.published_at).toLocaleDateString(
+                                "ja-JP",
+                                { timeZone: "Asia/Tokyo" }
+                            )}
+                        </time>
+                    )}
                 </div>
             </div>
         </Link>

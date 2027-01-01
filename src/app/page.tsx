@@ -1,11 +1,8 @@
-import { api } from "@/lib/api";
+import { getArticles } from "@/lib/article";
 import ArticleCard from "@/components/articles/ArticleCard";
-import type { Pagination } from "@/types/pagination";
-import type { Article } from "@/types/article";
-
 
 export default async function Home() {
-    const articles = await api<Pagination<Article>>("/articles");
+    const articles = await getArticles();
 
     return (
         <div className="grid grid-cols-1 mobile:grid-cols-2 wide:grid-cols-3 gap-4">
